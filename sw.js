@@ -1,5 +1,5 @@
 /* NOTECal Service Worker — cache-first, offline-capable */
-const CACHE = 'noical-v6';
+const CACHE = 'noical-v7';
 const PRECACHE = [
   './',
   './index.html',
