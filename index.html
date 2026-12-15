@@ -52,7 +52,8 @@
 
 /* ── RESET ─────────────────────────── */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;overflow:hidden;-webkit-tap-highlight-color:transparent}
+html,html{font-size:var(--fs)}
+body{height:100%;overflow:hidden;-webkit-tap-highlight-color:transparent}
 body{
   font-family:var(--ui-font);font-size:var(--fs);
   background:var(--bg);color:var(--text);
@@ -70,7 +71,7 @@ a{color:inherit;text-decoration:none}
   font-family:'Material Symbols Rounded';font-weight:normal;font-style:normal;
   line-height:1;letter-spacing:normal;text-transform:none;
   display:inline-block;white-space:nowrap;direction:ltr;
-  -webkit-font-smoothing:antialiased;user-select:none;font-size:22px
+  -webkit-font-smoothing:antialiased;user-select:none;font-size:1.5714rem
 }
 
 /* ── APP LAYOUT ─────────────────── */
@@ -119,12 +120,12 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;align-items:center;gap:8px;
   padding:6px 10px 4px;flex-shrink:0;
 }
-#cal-nav h2{font-size:16px;font-weight:700;letter-spacing:-.3px;margin-right:2px}
+#cal-nav h2{font-size:1.1429rem;font-weight:700;letter-spacing:-.3px;margin-right:2px}
 .cal-select{
   padding:7px 10px;border-radius:var(--rs);
   background:var(--surface2);border:1px solid var(--border);
   color:var(--text);cursor:pointer;font-family:var(--ui-font);
-  font-size:13px;appearance:none;-webkit-appearance:none;
+  font-size:0.9286rem;appearance:none;-webkit-appearance:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238890b8'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 8px center;
   padding-right:26px;transition:var(--tr);min-height:40px;
@@ -132,7 +133,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .today-btn{
   padding:7px 14px;border-radius:var(--rs);min-height:40px;
   background:var(--accent-soft);border:1px solid var(--accent-border);
-  color:var(--accent);font-size:12px;font-weight:700;transition:var(--tr);
+  color:var(--accent);font-size:0.8571rem;font-weight:700;transition:var(--tr);
 }
 .today-btn:active{background:var(--accent);color:#fff}
 .nav-arrow{
@@ -153,7 +154,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 .cal-wday{
   text-align:center;padding:8px 2px 6px;
-  font-size:11px;font-weight:700;color:var(--text2);
+  font-size:0.7857rem;font-weight:700;color:var(--text2);
   letter-spacing:.3px;
 }
 /* Sat = blue, Sun = red */
@@ -180,7 +181,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   border:2px solid #ef4444;
   background:transparent;color:var(--text);font-weight:700;
   display:flex;align-items:center;justify-content:center;
-  flex-direction:column;font-size:13px;gap:0;
+  flex-direction:column;font-size:0.9286rem;gap:0;
 }
 
 .cal-day.selected{background:var(--accent-soft)}
@@ -192,13 +193,13 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 /* Today overrides color */
 .cal-day.today .day-num{color:var(--text)!important}
 .day-num{
-  font-size:15px;font-weight:500;line-height:1;
+  font-size:1.0714rem;font-weight:500;line-height:1;
   width:30px;height:30px;display:flex;align-items:center;justify-content:center;
   border-radius:4px;color:var(--text);transition:var(--tr);
 }
 .day-dots{display:flex;flex-wrap:wrap;gap:2px;margin-top:2px;justify-content:center}
 .day-dot{width:4px;height:4px;border-radius:50%;flex-shrink:0}
-.day-more{font-size:8px;color:var(--text3);font-weight:700}
+.day-more{font-size:0.5714rem;color:var(--text3);font-weight:700}
 
 /* ── BOTTOM NAV ────────────────── */
 #bottom-nav{
@@ -225,7 +226,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 [data-theme=dark] .nav-item.active,[data-theme=dark] .nav-item:active{color:var(--accent)}
 .nav-item .ms{font-size:24px}
-.nav-item span.nav-label{font-size:10px;font-weight:600;letter-spacing:.3px}
+.nav-item span.nav-label{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:0.7143rem;font-weight:600;letter-spacing:.3px}
 .nav-pill{
   position:absolute;top:8px;width:4px;height:4px;border-radius:50%;
   background:var(--accent);opacity:0;transition:opacity .2s;
@@ -260,7 +261,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;align-items:center;padding:0 16px 12px;
   flex-shrink:0;
 }
-#day-panel-title{font-size:15px;font-weight:700;flex:1}
+#day-panel-title{font-size:1.0714rem;font-weight:700;flex:1}
 .close-panel{
   width:36px;height:36px;border-radius:var(--rs);
   color:var(--text2);transition:var(--tr);
@@ -281,7 +282,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
   gap:4px;padding:10px 4px;border-radius:var(--r);
   background:var(--accent);border:none;
-  font-size:11px;font-weight:700;transition:var(--tr);
+  font-size:0.7857rem;font-weight:700;transition:var(--tr);
   color:#fff !important;min-height:56px;touch-action:manipulation;
   letter-spacing:.2px;
 }
@@ -308,11 +309,11 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   background:var(--accent-soft);color:var(--accent);flex-shrink:0;
 }
 .item-type-icon .ms{font-size:17px}
-.item-title{font-size:14px;font-weight:600;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.item-meta{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--text3);padding-left:42px}
+.item-title{font-size:1rem;font-weight:600;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item-meta{display:flex;align-items:center;gap:6px;font-size:0.7857rem;color:var(--text3);padding-left:42px}
 .item-folder-tag{
   display:flex;align-items:center;gap:3px;
-  font-size:14px;font-weight:600;color:var(--text2);
+  font-size:1rem;font-weight:600;color:var(--text2);
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   max-width:45%;
 }
@@ -355,10 +356,20 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .modal-editor{height:100dvh!important}
 .modal-head{
   display:flex;align-items:center;gap:10px;
-  padding:16px 18px;border-bottom:1px solid var(--border);
+  padding:16px 18px;
+  border-bottom:1px solid var(--accent-border);
+  background:rgba(var(--accent-r),var(--accent-g),var(--accent-b),.1);
+  backdrop-filter:blur(12px);
   flex-shrink:0;
 }
-.modal-head h2{font-size:16px;font-weight:700;flex:1}
+[data-theme=light] .modal-head{
+  background:var(--accent);
+  border-bottom:1px solid var(--accent);
+  color:#fff;
+}
+[data-theme=light] .modal-head .ibtn,
+[data-theme=light] .modal-head .ibtn.accent{color:#fff}
+.modal-head h2{font-size:1.1429rem;font-weight:700;flex:1}
 .modal-body{
   flex:1;overflow-y:auto;padding:18px;
   -webkit-overflow-scrolling:touch;
@@ -381,11 +392,11 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 .modal-showcase .showcase-icon .ms{font-size:28px}
 .modal-showcase .showcase-label{
-  font-size:11px;font-weight:700;color:var(--text3);
+  font-size:0.7857rem;font-weight:700;color:var(--text3);
   text-transform:uppercase;letter-spacing:.6px;
 }
 .modal-showcase .showcase-value{
-  font-size:17px;font-weight:700;color:var(--text);
+  font-size:1.2143rem;font-weight:700;color:var(--text);
   word-break:break-word;max-width:100%;font-family:monospace;line-height:1.4;
 }
 .modal-showcase .btn{margin-top:10px}
@@ -404,7 +415,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .btn{
   display:flex;align-items:center;gap:6px;
   padding:10px 18px;border-radius:var(--rs);
-  font-size:13px;font-weight:600;transition:var(--tr);
+  font-size:0.9286rem;font-weight:600;transition:var(--tr);
   min-height:44px;touch-action:manipulation;
 }
 .btn.primary{background:var(--accent);color:#fff}
@@ -417,11 +428,11 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 
 /* ── FORM ELEMENTS ──────────────── */
 .form-group{margin-bottom:16px}
-.form-label{display:block;font-size:12px;font-weight:700;color:var(--text3);margin-bottom:8px;text-transform:uppercase;letter-spacing:.6px}
+.form-label{display:block;font-size:0.8571rem;font-weight:700;color:var(--text3);margin-bottom:8px;text-transform:uppercase;letter-spacing:.6px}
 .form-input{
   width:100%;padding:12px 14px;border-radius:var(--rs);
   background:var(--surface2);border:1px solid var(--border);
-  color:var(--text);transition:var(--tr);font-size:15px;min-height:48px;
+  color:var(--text);transition:var(--tr);font-size:1.0714rem;min-height:48px;
 }
 .form-input:focus{border-color:var(--accent-border);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}
 .form-select{
@@ -431,7 +442,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   appearance:none;-webkit-appearance:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238890b8'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 14px center;
-  padding-right:36px;transition:var(--tr);min-height:48px;font-size:14px;
+  padding-right:36px;transition:var(--tr);min-height:48px;font-size:1rem;
 }
 .form-select:focus{border-color:var(--accent-border);outline:none}
 .color-swatches{display:flex;gap:8px;flex-wrap:nowrap;justify-content:center;align-items:center;width:100%;overflow-x:auto;padding-bottom:2px}
@@ -443,7 +454,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .color-swatch.active::after{
   content:'✓';position:absolute;inset:0;display:flex;
   align-items:center;justify-content:center;
-  color:#fff;font-size:14px;font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.5);
+  color:#fff;font-size:1rem;font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.5);
 }
 .color-custom{cursor:pointer;overflow:hidden;display:flex;align-items:center;justify-content:center;background:var(--surface3);border:2px dashed var(--border2)}
 .color-custom input[type=color]{position:absolute;width:100%;height:100%;opacity:0;cursor:pointer}
@@ -481,7 +492,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .editor-topbar .ne-folder-inline option{background:var(--accent);color:#fff}
 .editor-topbar::-webkit-scrollbar{height:0}
 .editor-title-input{
-  flex:1;font-size:15px;font-weight:700;padding:6px 0;
+  flex:1;font-size:1.0714rem;font-weight:700;padding:6px 0;
   background:none;color:var(--text);min-width:80px;
 }
 .editor-title-input::placeholder{color:var(--text3)}
@@ -504,7 +515,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   padding:6px 28px 6px 10px;border-radius:var(--rs);
   background:var(--surface2);border:1px solid var(--border);
   color:var(--text);cursor:pointer;font-family:var(--ui-font);
-  font-size:12px;appearance:none;-webkit-appearance:none;
+  font-size:0.8571rem;appearance:none;-webkit-appearance:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238890b8'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 8px center;
 }
@@ -512,7 +523,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;align-items:center;justify-content:center;
   width:48px;height:48px;border-radius:50%;
   background:var(--accent);color:#fff;
-  font-size:24px;box-shadow:0 4px 14px rgba(var(--accent-r),var(--accent-g),var(--accent-b),.4);
+  font-size:1.7143rem;box-shadow:0 4px 14px rgba(var(--accent-r),var(--accent-g),var(--accent-b),.4);
   transition:var(--tr);margin:12px auto;flex-shrink:0;
 }
 .add-todo-btn:active{opacity:.85;transform:scale(1.05)}
@@ -520,7 +531,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   padding:6px 28px 6px 10px;border-radius:var(--rs);
   background:var(--surface2);border:1px solid var(--border);
   color:var(--text);cursor:pointer;font-family:var(--ui-font);
-  font-size:12px;appearance:none;-webkit-appearance:none;
+  font-size:0.8571rem;appearance:none;-webkit-appearance:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238890b8'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 8px center;
   max-width:130px;flex-shrink:0;
@@ -534,7 +545,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 /* Folder select inline in topbar */
 .ne-folder-inline{
   width:auto;max-width:44%;min-width:90px;flex-shrink:0;
-  font-size:12px;padding:6px 28px 6px 10px;
+  font-size:0.8571rem;padding:6px 28px 6px 10px;
   min-height:36px;border-radius:var(--rs);
   background-color:var(--accent);
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23ffffff'/%3E%3C/svg%3E");
@@ -548,7 +559,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;align-items:center;gap:4px;flex-shrink:0;
   padding:6px 10px;border-radius:var(--rs);
   background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.2);
-  color:#ef4444;font-size:12px;font-weight:700;transition:var(--tr);
+  color:#ef4444;font-size:0.8571rem;font-weight:700;transition:var(--tr);
   white-space:nowrap;
 }
 .note-clear-btn:active{background:rgba(239,68,68,.2)}
@@ -556,7 +567,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;align-items:center;gap:4px;flex-shrink:0;
   padding:6px 12px;border-radius:var(--rs);
   background:var(--accent);color:#fff;
-  font-size:12px;font-weight:700;transition:var(--tr);
+  font-size:0.8571rem;font-weight:700;transition:var(--tr);
   white-space:nowrap;
 }
 .note-save-btn:active{opacity:.88}
@@ -571,7 +582,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   padding:8px 14px;border-bottom:1px solid var(--border);
   flex-shrink:0;background:var(--surface);
 }
-.editor-meta .form-select{max-width:100%;font-size:13px;padding:8px 32px 8px 12px;min-height:44px}
+.editor-meta .form-select{max-width:100%;font-size:0.9286rem;padding:8px 32px 8px 12px;min-height:44px}
 .editor-options{
   display:flex;align-items:center;justify-content:center;gap:8px;
   padding:8px 10px;border-bottom:1px solid var(--border);
@@ -636,7 +647,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .ne-toolbar-toggle{color:var(--text2)}
 .ne-toolbar-toggle.active{background:var(--accent-soft);color:var(--accent)}
 
-.editor-options label{font-size:11px;font-weight:700;color:var(--text3);white-space:nowrap;text-transform:uppercase;letter-spacing:.4px}
+.editor-options label{font-size:0.7857rem;font-weight:700;color:var(--text3);white-space:nowrap;text-transform:uppercase;letter-spacing:.4px}
 .bg-color-btn{
   width:30px;height:30px;border-radius:6px;
   border:2px solid var(--border2);cursor:pointer;
@@ -698,7 +709,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .todo-check.done .ms{display:block}
 .todo-text{
   flex:1;background:none;border:none;outline:none;
-  font-family:var(--item-font);font-size:15px;color:var(--text);
+  font-family:var(--item-font);font-size:1.0714rem;color:var(--text);
   min-height:44px;
 }
 .todo-text.done-text{text-decoration:line-through;color:var(--text3)}
@@ -728,14 +739,14 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .col-resize-select{
   padding:7px 8px;border-radius:var(--rs);
   background:var(--surface2);border:1px solid var(--border);
-  color:var(--text);font-family:var(--ui-font);font-size:12px;
+  color:var(--text);font-family:var(--ui-font);font-size:0.8571rem;
   cursor:pointer;min-height:40px;flex-shrink:0;
 }
-.resize-label{font-size:11px;color:var(--text3);white-space:nowrap;flex-shrink:0}
+.resize-label{font-size:0.7857rem;color:var(--text3);white-space:nowrap;flex-shrink:0}
 .table-wrap{flex:1;overflow:auto;padding:14px;-webkit-overflow-scrolling:touch}
 .data-table{
   border-collapse:collapse;min-width:100%;
-  font-family:var(--item-font);font-size:13px;
+  font-family:var(--item-font);font-size:0.9286rem;
 }
 .data-table th,.data-table td{
   border:1px solid var(--border2);padding:10px 12px;
@@ -744,7 +755,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 .data-table th{
   background:var(--surface2);font-weight:700;
-  position:sticky;top:0;z-index:2;font-size:12px;
+  position:sticky;top:0;z-index:2;font-size:0.8571rem;
   text-transform:uppercase;letter-spacing:.5px;
 }
 .data-table td:focus,.data-table th:focus{
@@ -753,7 +764,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 .data-table tr:hover td{background:var(--surface2)}
 .row-num{
-  color:var(--text3);font-size:11px;text-align:center;
+  color:var(--text3);font-size:0.7857rem;text-align:center;
   background:var(--surface2)!important;pointer-events:none;
   position:sticky;left:0;z-index:1;min-width:36px!important;width:36px;
 }
@@ -763,10 +774,10 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;gap:8px;align-items:center;padding:10px 14px;
   border-bottom:1px solid var(--border);flex-shrink:0;flex-wrap:wrap;
 }
-.folders-controls .form-select{flex:1;font-size:13px;padding:8px 32px 8px 10px;min-height:44px}
+.folders-controls .form-select{flex:1;font-size:0.9286rem;padding:8px 32px 8px 10px;min-height:44px}
 .view-toggle{display:flex;gap:2px;background:var(--surface2);border-radius:var(--rs);padding:2px}
 .vt-btn{
-  padding:8px 12px;border-radius:8px;font-size:12px;
+  padding:8px 12px;border-radius:8px;font-size:0.8571rem;
   color:var(--text2);transition:var(--tr);display:flex;align-items:center;
   min-height:40px;
 }
@@ -796,8 +807,8 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;align-items:center;justify-content:center;opacity:.9;flex-shrink:0;
 }
 .folder-card-icon .ms{font-size:18px;color:#fff}
-.folder-card-name{font-size:12px;font-weight:700;text-align:left;word-break:break-word;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.folder-card-count{font-size:10px;color:var(--text3)}
+.folder-card-name{font-size:1.0714rem;font-weight:700;text-align:left;word-break:break-word;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.folder-card-count{font-size:0.7143rem;color:var(--text3)}
 .folder-card-actions{
   display:none;flex-direction:row;gap:2px;
   border-top:1px solid var(--border);
@@ -806,7 +817,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .folder-card.lp-active .folder-card-actions{display:flex}
 .folder-card-actions .act-btn{flex:1;width:auto;height:30px;border-radius:var(--rs);}
 .folder-card-actions .act-btn .ms{font-size:16px}
-.folder-card-date{font-size:10px;color:var(--text3);margin-top:1px}
+.folder-card-date{font-size:0.7143rem;color:var(--text3);margin-top:1px}
 .folder-card.list-card{padding:12px 14px}
 .folder-card.list-card .folder-card-icon{width:40px;height:40px}
 .folder-card.list-card .folder-card-icon .ms{font-size:22px}
@@ -835,13 +846,13 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 
 /* ── SETTINGS ─────────────────── */
 .settings-section{margin-bottom:24px}
-.settings-section h3{font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.8px;margin-bottom:12px}
+.settings-section h3{font-size:0.8571rem;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.8px;margin-bottom:12px}
 .theme-toggle{display:flex;gap:8px}
 .theme-opt{
   flex:1;padding:12px;border-radius:var(--rs);
   border:1px solid var(--border);cursor:pointer;
   display:flex;align-items:center;justify-content:center;gap:8px;
-  font-size:13px;font-weight:600;transition:var(--tr);color:var(--text2);
+  font-size:0.9286rem;font-weight:600;transition:var(--tr);color:var(--text2);
   min-height:48px;
 }
 .theme-opt.active{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
@@ -872,12 +883,12 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   -webkit-appearance:none;width:22px;height:22px;
   border-radius:50%;background:var(--accent);cursor:pointer;
 }
-.slider-val{font-size:13px;font-weight:700;color:var(--accent);min-width:36px;text-align:right}
+.slider-val{font-size:0.9286rem;font-weight:700;color:var(--accent);min-width:36px;text-align:right}
 .font-opts{display:flex;gap:8px;flex-wrap:wrap}
 .font-opt{
   padding:10px 14px;border-radius:var(--rs);
   border:1px solid var(--border);cursor:pointer;
-  font-size:13px;transition:var(--tr);color:var(--text2);min-height:44px;
+  font-size:0.9286rem;transition:var(--tr);color:var(--text2);min-height:44px;
   display:flex;align-items:center;
 }
 .font-opt.active{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
@@ -889,11 +900,11 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   padding:14px 16px;border-bottom:1px solid var(--border);flex-shrink:0;
 }
 .search-input-wrap .ms{font-size:24px;color:var(--text3)}
-.search-input-wrap input{flex:1;font-size:16px;background:none;color:var(--text);min-height:44px}
+.search-input-wrap input{flex:1;font-size:1.1429rem;background:none;color:var(--text);min-height:44px}
 .search-input-wrap input::placeholder{color:var(--text3)}
 #search-results{flex:1;overflow-y:auto;padding:14px;-webkit-overflow-scrolling:touch}
 .search-group-title{
-  font-size:11px;font-weight:700;color:var(--text3);
+  font-size:0.7857rem;font-weight:700;color:var(--text3);
   text-transform:uppercase;letter-spacing:.8px;margin:14px 0 8px;
 }
 .search-result-item{
@@ -909,8 +920,8 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 .search-result-icon .ms{font-size:18px;color:var(--accent)}
 .search-result-info{flex:1}
-.search-result-title{font-size:14px;font-weight:600}
-.search-result-sub{font-size:11px;color:var(--text3);margin-top:2px}
+.search-result-title{font-size:1rem;font-weight:600}
+.search-result-sub{font-size:0.7857rem;color:var(--text3);margin-top:2px}
 .search-empty{
   display:flex;flex-direction:column;align-items:center;
   padding:48px 20px;color:var(--text3);gap:14px;text-align:center;
@@ -928,7 +939,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .dropdown-item{
   display:flex;align-items:center;gap:12px;
   padding:13px 14px;border-radius:var(--rs);
-  cursor:pointer;transition:var(--tr);font-size:14px;min-height:48px;
+  cursor:pointer;transition:var(--tr);font-size:1rem;min-height:48px;
 }
 .dropdown-item:active{background:var(--surface3)}
 .dropdown-item .ms{font-size:19px;color:var(--text3)}
@@ -942,7 +953,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 .toast{
   padding:12px 20px;border-radius:var(--r);
-  font-size:13px;font-weight:700;
+  font-size:0.9286rem;font-weight:700;
   background:var(--surface3);border:1px solid var(--border2);
   box-shadow:0 8px 30px var(--shadow);
   animation:toastIn .3s cubic-bezier(.34,1.56,.64,1);
@@ -958,11 +969,11 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   padding:32px 16px;color:var(--text3);gap:12px;text-align:center;
 }
 .empty-state .ms{font-size:44px;opacity:.35}
-.empty-state p{font-size:13px}
+.empty-state p{font-size:0.9286rem}
 .divider{height:1px;background:var(--border);margin:12px 0}
 .chip{
   display:inline-flex;align-items:center;gap:4px;
-  padding:3px 10px;border-radius:20px;font-size:11px;
+  padding:3px 10px;border-radius:20px;font-size:0.7857rem;
   background:var(--accent-soft);color:var(--accent);font-weight:700;
 }
 /* bg-opt swatches */
@@ -1012,7 +1023,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   background:var(--surface3)!important;
   display:flex;align-items:center;justify-content:center;
   border:2px dashed var(--border2);
-  font-size:16px;color:var(--text3);
+  font-size:1.1429rem;color:var(--text3);
 }
 
 /* ── PIN DISPLAY ──────────────── */
@@ -1029,7 +1040,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   display:flex;align-items:center;gap:8px;
   padding:6px 10px 4px;flex-shrink:0;
 }
-#cal-nav h2{font-size:16px;font-weight:700;letter-spacing:-.3px;margin-right:2px}
+#cal-nav h2{font-size:1.1429rem;font-weight:700;letter-spacing:-.3px;margin-right:2px}
 
 /* ═══════════════════════════════════
    SMOOTH ANIMATIONS v2
@@ -1126,7 +1137,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   width:100%;display:flex;align-items:center;justify-content:space-between;
   padding:12px 14px;border-radius:var(--rs);
   background:var(--surface2);border:1px solid var(--border);
-  color:var(--text);font-size:15px;font-weight:600;
+  color:var(--text);font-size:1.0714rem;font-weight:600;
   transition:var(--tr);cursor:pointer;min-height:48px;
 }
 .font-dd-btn.open{border-color:var(--accent-border);box-shadow:0 0 0 3px var(--accent-soft)}
@@ -1142,7 +1153,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .font-dd-panel.open{display:flex}
 .font-dd-opt{
   padding:10px 14px;border-radius:var(--rs);cursor:pointer;
-  font-size:15px;transition:background .15s;color:var(--text);min-height:44px;
+  font-size:1.0714rem;transition:background .15s;color:var(--text);min-height:44px;
   display:flex;align-items:center;touch-action:manipulation;
 }
 .font-dd-opt:active,.font-dd-opt:hover{background:var(--surface3)}
@@ -1171,7 +1182,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   transition:opacity .35s ease;
 }
 #enc-lock.hiding{opacity:0;pointer-events:none}
-.enc-lock-logo{display:flex;align-items:center;gap:8px;color:var(--accent);margin-bottom:36px;font-size:22px;font-weight:700;font-family:'Comfortaa',cursive;}
+.enc-lock-logo{display:flex;align-items:center;gap:8px;color:var(--accent);margin-bottom:36px;font-size:1.5714rem;font-weight:700;font-family:'Comfortaa',cursive;}
 .enc-lock-logo .ms{font-size:32px}
 .enc-icon-wrap{width:96px;height:96px;border-radius:50%;background:var(--accent-soft);border:2px solid var(--accent-border);display:flex;align-items:center;justify-content:center;margin-bottom:28px;position:relative;transition:all .25s ease;}
 .enc-icon-wrap.pulse{animation:encPulse .6s ease;}
@@ -1180,21 +1191,21 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .enc-icon-wrap.error .ms{color:#ef4444}
 @keyframes encPulse{0%{transform:scale(1)}50%{transform:scale(1.08);box-shadow:0 0 0 12px var(--accent-soft)}100%{transform:scale(1)}}
 @keyframes encShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
-.enc-lock-title{font-size:20px;font-weight:700;margin-bottom:8px;letter-spacing:-.3px}
-.enc-lock-sub{font-size:13px;color:var(--text2);margin-bottom:40px;text-align:center;padding:0 32px}
-.enc-submit-btn{padding:14px 44px;border-radius:50px;background:var(--accent);color:#fff;font-size:15px;font-weight:700;font-family:'Comfortaa',cursive;box-shadow:0 6px 24px rgba(var(--accent-r),var(--accent-g),var(--accent-b),.4);transition:all .2s ease;margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.enc-lock-title{font-size:1.4286rem;font-weight:700;margin-bottom:8px;letter-spacing:-.3px}
+.enc-lock-sub{font-size:0.9286rem;color:var(--text2);margin-bottom:40px;text-align:center;padding:0 32px}
+.enc-submit-btn{padding:14px 44px;border-radius:50px;background:var(--accent);color:#fff;font-size:1.0714rem;font-weight:700;font-family:'Comfortaa',cursive;box-shadow:0 6px 24px rgba(var(--accent-r),var(--accent-g),var(--accent-b),.4);transition:all .2s ease;margin-bottom:16px;display:flex;align-items:center;gap:10px;}
 .enc-submit-btn:active{opacity:.85;transform:scale(.97)}
 .enc-submit-btn .ms{font-size:20px}
-.enc-skip-btn{font-size:12px;color:var(--text3);padding:8px 16px;font-family:'Comfortaa',cursive;transition:color .2s;}
+.enc-skip-btn{font-size:0.8571rem;color:var(--text3);padding:8px 16px;font-family:'Comfortaa',cursive;transition:color .2s;}
 .enc-skip-btn:active{color:var(--text2)}
-.enc-status{font-size:12px;margin-top:12px;min-height:20px;color:var(--text3);transition:color .2s;text-align:center;}
+.enc-status{font-size:0.8571rem;margin-top:12px;min-height:20px;color:var(--text3);transition:color .2s;text-align:center;}
 .enc-status.err{color:#ef4444}
 .enc-status.ok{color:#22c55e}
 .enc-toggle-row{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--border);}
 .enc-toggle-row:last-child{border-bottom:none}
 .enc-toggle-label{display:flex;flex-direction:column;gap:3px}
-.enc-toggle-label span{font-size:13px;font-weight:600}
-.enc-toggle-label small{font-size:11px;color:var(--text3)}
+.enc-toggle-label span{font-size:0.9286rem;font-weight:600}
+.enc-toggle-label small{font-size:0.7857rem;color:var(--text3)}
 .enc-input-wrap{
   width:100%;max-width:300px;position:relative;margin-bottom:12px;
 }
@@ -1202,7 +1213,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   width:100%;padding:14px 48px 14px 18px;
   border-radius:50px;background:var(--surface2);
   border:1.5px solid var(--border2);color:var(--text);
-  font-size:15px;font-family:var(--ui-font);
+  font-size:1.0714rem;font-family:var(--ui-font);
   transition:border-color .2s,box-shadow .2s;
 }
 .enc-passphrase-input:focus{
@@ -1229,7 +1240,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .enc-bio-btn{
   width:100%;max-width:300px;padding:18px 24px;border-radius:50px;
   background:var(--surface2);border:1.5px solid var(--accent-border);
-  color:var(--accent);font-size:15px;font-weight:700;
+  color:var(--accent);font-size:1.0714rem;font-weight:700;
   display:flex;align-items:center;justify-content:center;gap:10px;
   font-family:'Comfortaa',cursive;transition:all .2s ease;
   box-shadow:0 4px 20px rgba(var(--accent-r),var(--accent-g),var(--accent-b),.18);
@@ -1241,7 +1252,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .enc-bio-divider{
   width:100%;max-width:300px;
   display:flex;align-items:center;gap:10px;
-  color:var(--text3);font-size:11px;font-weight:600;
+  color:var(--text3);font-size:0.7857rem;font-weight:600;
   letter-spacing:.4px;text-transform:uppercase;margin:12px 0 4px;
 }
 .enc-bio-divider::before,.enc-bio-divider::after{
@@ -1260,7 +1271,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   padding:14px 16px 10px;flex-shrink:0;
   border-bottom:1px solid var(--border);
 }
-.vault-head h2{font-size:17px;font-weight:700;flex:1;letter-spacing:-.3px}
+.vault-head h2{font-size:1.2143rem;font-weight:700;flex:1;letter-spacing:-.3px}
 .vault-search-wrap{
   padding:10px 14px 8px;flex-shrink:0;
 }
@@ -1268,7 +1279,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   width:100%;padding:10px 14px 10px 38px;
   border-radius:50px;background:var(--surface2);
   border:1px solid var(--border);color:var(--text);
-  font-size:14px;font-family:var(--ui-font);
+  font-size:1rem;font-family:var(--ui-font);
   transition:var(--tr);position:relative;
 }
 .vault-search:focus{border-color:var(--accent-border);box-shadow:0 0 0 3px var(--accent-soft);outline:none}
@@ -1293,19 +1304,19 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   width:36px;height:36px;border-radius:var(--rs);
   background:var(--accent-soft);border:1px solid var(--accent-border);
   display:flex;align-items:center;justify-content:center;flex-shrink:0;
-  font-size:13px;font-weight:700;color:var(--accent);overflow:hidden;
+  font-size:0.9286rem;font-weight:700;color:var(--accent);overflow:hidden;
 }
 .vault-favicon img{width:100%;height:100%;object-fit:contain;border-radius:var(--rs)}
-.vault-site{font-size:14px;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.vault-user{font-size:12px;color:var(--text2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:6px}
+.vault-site{font-size:1rem;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vault-user{font-size:0.8571rem;color:var(--text2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:6px}
 .vault-pass-row{display:flex;align-items:center;gap:6px}
 .vault-pass-val{
-  flex:1;font-family:monospace;font-size:13px;
+  flex:1;font-family:monospace;font-size:0.9286rem;
   color:var(--text2);letter-spacing:1px;white-space:nowrap;
   overflow:hidden;text-overflow:ellipsis;
 }
 .vault-copy-btn{
-  padding:6px 10px;border-radius:var(--rs);font-size:11px;font-weight:700;
+  padding:6px 10px;border-radius:var(--rs);font-size:0.7857rem;font-weight:700;
   background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent-border);
   transition:var(--tr);white-space:nowrap;display:flex;align-items:center;gap:4px;
 }
@@ -1343,12 +1354,12 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   flex:1;gap:10px;color:var(--text3);padding:40px 20px;text-align:center;
 }
 .vault-empty .ms{font-size:48px;color:var(--text3);opacity:.5}
-.vault-empty p{font-size:14px;line-height:1.5}
+.vault-empty p{font-size:1rem;line-height:1.5}
 .pass-gen-row{display:flex;align-items:center;gap:8px;margin-top:4px}
 .pass-gen-out{
   flex:1;padding:10px 12px;border-radius:var(--rs);
   background:var(--surface3);border:1px solid var(--border);
-  font-family:monospace;font-size:13px;color:var(--text);
+  font-family:monospace;font-size:0.9286rem;color:var(--text);
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .vault-strength-row{display:flex;gap:4px;height:3px;margin-top:6px;border-radius:2px;overflow:hidden}
@@ -1358,8 +1369,8 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   flex:1;gap:14px;padding:32px 24px;text-align:center;color:var(--text2);
 }
 .vault-enc-gate .ms{font-size:52px;color:var(--text3);opacity:.6}
-.vault-enc-gate h3{font-size:16px;font-weight:700;color:var(--text)}
-.vault-enc-gate p{font-size:13px;line-height:1.5}
+.vault-enc-gate h3{font-size:1.1429rem;font-weight:700;color:var(--text)}
+.vault-enc-gate p{font-size:0.9286rem;line-height:1.5}
 
 /* vault type chips */
 .vault-type-chips{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap}
@@ -1367,7 +1378,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
   flex:1;min-width:70px;display:flex;flex-direction:column;align-items:center;gap:3px;
   padding:8px 6px;border-radius:var(--rs);
   background:var(--surface2);border:1.5px solid var(--border);
-  color:var(--text2);font-size:11px;font-weight:700;cursor:pointer;
+  color:var(--text2);font-size:0.7857rem;font-weight:700;cursor:pointer;
   transition:var(--tr);letter-spacing:.2px;
 }
 .vault-type-chip .ms{font-size:20px}
@@ -1379,7 +1390,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 /* vault card chip */
 .vault-card-chip{
   display:inline-flex;align-items:center;gap:4px;
-  padding:2px 8px;border-radius:20px;font-size:10px;font-weight:700;
+  padding:2px 8px;border-radius:20px;font-size:0.7143rem;font-weight:700;
   background:var(--surface3);color:var(--text3);
   border:1px solid var(--border2);flex-shrink:0;
 }
@@ -1388,7 +1399,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 
 /* ── AUTOSAVE BADGE & TABLE RESIZE ── */
 .autosave-badge{
-  font-size:11px;font-weight:600;color:var(--text3);
+  font-size:0.7857rem;font-weight:600;color:var(--text3);
   padding:2px 8px;border-radius:10px;background:var(--surface2);
   white-space:nowrap;flex-shrink:0;transition:opacity .2s;
   display:none;align-items:center;gap:4px;
@@ -1407,14 +1418,13 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 }
 .table-resize-tip{
   position:fixed;z-index:10011;pointer-events:none;
-  background:var(--accent);color:#fff;font-size:11px;font-weight:700;
+  background:var(--accent);color:#fff;font-size:0.7857rem;font-weight:700;
   padding:3px 8px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.3);
   white-space:nowrap;
 }
 #day-panel.fab-mode.open{z-index:10002}
 #overlay.editor-mode{z-index:10005}
 #overlay.editor-mode ~ #home-fab{display:none!important}
-
 </style>
 </head>
 <body>
@@ -1449,7 +1459,7 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
     <!-- today button row -->
     <div id="cal-nav" style="padding:8px 12px 4px;display:flex;align-items:center;gap:8px">
       <button class="today-btn" id="today-btn">Today</button>
-      <span id="cal-month-label" style="font-size:13px;color:var(--text2);font-weight:600"></span>
+      <span id="cal-month-label" style="font-size:0.9286rem;color:var(--text2);font-weight:600"></span>
     </div>
     <div class="cal-weekdays" id="cal-weekdays"></div>
     <div id="cal-grid"></div>
@@ -2090,7 +2100,7 @@ function itemCard(it){
     <div class="item-card-top">
       <div class="item-type-icon"><span class="ms">${typeIcon(it.type)}</span></div>
       <span class="item-title">${it.title||'Untitled'}</span>
-      <span class="item-folder-tag"><span class="ms" style="font-size:13px;color:${col}">folder</span>${fname}</span>
+      <span class="item-folder-tag"><span class="ms" style="font-size:0.9286rem;color:${col}">folder</span>${fname}</span>
     </div>
     <div class="item-meta">
       <span>${ts}</span>
@@ -2129,7 +2139,7 @@ function openMoveItemModal(type,id,onDone){
     <div class="modal-body" style="padding:10px">
       ${S.folders.map(f=>`<div class="folder-item-row" data-mv-fid="${f.id}" style="cursor:pointer;${f.id===item.folderId?'border-color:var(--accent);background:var(--accent-soft)':''}">
         <div style="width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:${f.color}20;flex-shrink:0"><span class="ms" style="color:${f.color}">folder</span></div>
-        <div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:600">${f.name}</div><div style="font-size:11px;color:var(--text3)">${getFolderItemCount(f.id)} items</div></div>
+        <div style="flex:1;min-width:0"><div style="font-size:1rem;font-weight:600">${f.name}</div><div style="font-size:0.7857rem;color:var(--text3)">${getFolderItemCount(f.id)} items</div></div>
         ${f.id===item.folderId?`<span class="ms" style="color:var(--accent)">check_circle</span>`:''}
       </div>`).join('')}
     </div>`,
@@ -2196,7 +2206,7 @@ function openExportMenu(type,id,mode,anchorEl,tableDataArg){
   const itemLabel=mode==='share'?'Share':'Download';
   const sel=document.createElement('select');
   sel.size=canXlsx?4:3;
-  sel.style.cssText='position:fixed;z-index:99999;background:var(--surface2);color:var(--text);border:1px solid var(--border2);border-radius:var(--r);font-family:var(--ui-font);font-size:14px;padding:4px;min-width:200px;box-shadow:0 10px 40px var(--shadow);outline:none;';
+  sel.style.cssText='position:fixed;z-index:99999;background:var(--surface2);color:var(--text);border:1px solid var(--border2);border-radius:var(--r);font-family:var(--ui-font);font-size:1rem;padding:4px;min-width:200px;box-shadow:0 10px 40px var(--shadow);outline:none;';
   sel.innerHTML=`<option value="text">${itemLabel} as Text</option><option value="image">${itemLabel} as Image</option><option value="pdf">${itemLabel} as PDF</option>${canXlsx?`<option value="xlsx">${itemLabel} as Spreadsheet</option>`:''}`;
   const anchor=anchorEl||document.getElementById('btn-folders')||document.body;
   const rect=anchor.getBoundingClientRect();
@@ -2357,7 +2367,7 @@ function openNoteEditor(id){
         </label>
         <button class="fmt-btn" id="ne-align-toggle" title="Alignment &amp; Lists"><span class="ms">format_align_justify</span></button>
         <div class="fmt-sep"></div>
-        <select class="bg-dropdown" id="ne-dl" title="Download" style="font-size:11px;padding:4px 24px 4px 8px;min-height:32px">
+        <select class="bg-dropdown" id="ne-dl" title="Download" style="font-size:0.7857rem;padding:4px 24px 4px 8px;min-height:32px">
           <option value="">Export</option>
           <option value="text">Text</option>
           <option value="image">Image</option>
@@ -2367,13 +2377,13 @@ function openNoteEditor(id){
         <button class="fmt-btn" id="ne-focus-fab" title="Focus mode"><span class="ms">fullscreen</span></button>
       </div>
       <div class="editor-options">
-        <select class="font-note-select" id="ne-font-sel" style="font-size:11px;padding:4px 24px 4px 8px;min-height:32px">
+        <select class="font-note-select" id="ne-font-sel" style="font-size:0.7857rem;padding:4px 24px 4px 8px;min-height:32px">
           ${NOTE_FONTS.map(f=>`<option value="${f}" style="font-family:'${f}'" ${f===curFont?'selected':''}>${f}</option>`).join('')}
         </select>
         <select class="bg-dropdown" id="ne-font-size" style="min-width:70px;padding:4px 24px 4px 8px;min-height:32px;font-size:12px">
           ${NOTE_SIZES.map(s=>`<option value="${s}" ${s===curSize?'selected':''}>${s}px</option>`).join('')}
         </select>
-        <select class="bg-dropdown" id="ne-bg-sel" style="font-size:11px;padding:4px 24px 4px 8px;min-height:32px">
+        <select class="bg-dropdown" id="ne-bg-sel" style="font-size:0.7857rem;padding:4px 24px 4px 8px;min-height:32px">
           ${BG_TYPES.map(b=>`<option value="${b.id}"${b.id===bg?' selected':''}>${b.label}</option>`).join('')}
         </select>
         <input type="color" id="ne-bg-color" title="Sheet color" value="${note&&note.bgColor?note.bgColor:'#faf8f4'}" style="width:28px;height:28px;border-radius:6px;border:2px solid var(--border2);cursor:pointer;padding:0;flex-shrink:0">
@@ -2551,7 +2561,7 @@ function openNoteEditor(id){
     const timeStr=`${String(h).padStart(2,'0')}:${String(mi).padStart(2,'0')} ${ampm}`;
     const dateStr=`${d} ${MONS[m-1]}, ${y}`;
     const dayTime=`${DAYS[dt.getDay()]}, ${timeStr}`;
-    return `<div class="note-pin-marker" data-pin="1" style="padding:7px 36px 0px 22px; margin-bottom: -1.8vh; line-height:1.5;user-select:none;pointer-events:none;"><div style="text-align:right;font-family:'${fontSel.value||curFont}',sans-serif;line-height:1.5;"><div style="font-size:13px;font-weight:700;letter-spacing:-.2px;">${dateStr}</div><div style="font-size:11px;opacity:0.7;">${dayTime}</div></div></div>`;
+    return `<div class="note-pin-marker" data-pin="1" style="padding:7px 36px 0px 22px; margin-bottom: -1.8vh; line-height:1.5;user-select:none;pointer-events:none;"><div style="text-align:right;font-family:'${fontSel.value||curFont}',sans-serif;line-height:1.5;"><div style="font-size:0.9286rem;font-weight:700;letter-spacing:-.2px;">${dateStr}</div><div style="font-size:0.7857rem;opacity:0.7;">${dayTime}</div></div></div>`;
   }
   function getPinMarker(){return pinSlot.querySelector('[data-pin="1"]');}
   function insertPinMarker(){if(!getPinMarker()){pinSlot.innerHTML=pinMarkerHTML();syncPinSlotBg();}}
@@ -2794,7 +2804,7 @@ function openTodoEditor(id){
   openModal(`
     <div class="editor-layout">
       <div class="editor-meta">
-        <span style="font-size:12px;font-weight:600;color:var(--text3)">Folder</span>
+        <span style="font-size:0.8571rem;font-weight:600;color:var(--text3)">Folder</span>
         <select class="form-select" id="td-folder">${folderSelect(todo?todo.folderId:S.folders[0]?.id)}</select>
       </div>
       <div class="editor-topbar">
@@ -2917,7 +2927,7 @@ function openTableEditor(id){
   openModal(`
     <div class="editor-layout">
       <div class="editor-meta">
-        <span style="font-size:12px;font-weight:600;color:var(--text3)">Folder</span>
+        <span style="font-size:0.8571rem;font-weight:600;color:var(--text3)">Folder</span>
         <select class="form-select" id="tb-folder">${folderSelect(tbl?tbl.folderId:S.folders[0]?.id)}</select>
       </div>
       <div class="editor-topbar">
@@ -3449,7 +3459,7 @@ function openFolderItems(fid){
       <div class="folder-items-header">
         <button class="ibtn" id="fi-back"><span class="ms">arrow_back</span></button>
         <div class="folder-badge" style="background:${f.color}20"><span class="ms" style="color:${f.color}">folder</span></div>
-        <h2 style="font-size:16px;font-weight:700">${f.name}</h2>
+        <h2 style="font-size:1.1429rem;font-weight:700">${f.name}</h2>
         <span class="chip" style="margin-left:8px">${all.length} items</span>
       </div>
       <div class="folder-items-add-bar">
@@ -3462,8 +3472,8 @@ function openFolderItems(fid){
           <div class="folder-item-row" data-type="${it.type}" data-id="${it.id}">
             <div class="item-type-icon" style="width:36px;height:36px"><span class="ms">${typeIcon(it.type)}</span></div>
             <div style="flex:1;min-width:0">
-              <div style="font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${it.title||'Untitled'}</div>
-              <div style="font-size:11px;color:var(--text3)">${fmtDate(it.date)} • ${typeName(it.type)}</div>
+              <div style="font-size:1rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${it.title||'Untitled'}</div>
+              <div style="font-size:0.7857rem;color:var(--text3)">${fmtDate(it.date)} • ${typeName(it.type)}</div>
             </div>
             <div style="display:flex;gap:2px;flex-shrink:0">
               <button class="act-btn" data-action="edit" data-type="${it.type}" data-id="${it.id}"><span class="ms">edit</span></button>
@@ -3579,7 +3589,7 @@ function openSettings(){
       </div>
       <div class="settings-section" id="enc-settings-section">
         <h3>Security & Encryption</h3>
-        <div id="enc-settings-body"><div style="font-size:12px;color:var(--text3);padding:8px 0">Loading…</div></div>
+        <div id="enc-settings-body"><div style="font-size:0.8571rem;color:var(--text3);padding:8px 0">Loading…</div></div>
       </div>
     </div>`,
   'modal modal-md');
@@ -3749,8 +3759,7 @@ function _getEditorExportSize(type){
     return{W:Math.round(el.clientWidth),H:Math.round(el.clientHeight)};
   }
   return{W:Math.min(window.innerWidth,800),H:Math.max(420,window.innerHeight-160)};
-}
-function _renderExportCanvas(type,id){
+}function _renderExportCanvas(type,id){
   const c=getItemContent(type,id);
   if(!c)return Promise.reject(new Error('Item not found'));
   const note=type==='note'?S.notes.find(n=>n.id===id):null;
@@ -4246,12 +4255,12 @@ async function renderEncSettings(container){
         <small>Re-encrypt vault with a new passphrase</small>
       </div>
       <button class="enc-submit-btn" id="enc-change-btn"
-              style="padding:8px 16px;font-size:12px;margin:0">Change</button>
+              style="padding:8px 16px;font-size:0.8571rem;margin:0">Change</button>
     </div>
     <div class="enc-toggle-row">
       <div class="enc-toggle-label">
         <span style="display:flex;align-items:center;gap:6px">
-          <span class="ms" style="font-size:18px;color:var(--accent)">fingerprint</span>
+          <span class="ms" style="font-size:1.2857rem;color:var(--accent)">fingerprint</span>
           Biometric Unlock
         </span>
         <small>${
@@ -4263,7 +4272,7 @@ async function renderEncSettings(container){
         }</small>
       </div>
       ${bioAvail ? `<button class="enc-submit-btn" id="enc-bio-toggle-btn"
-        style="padding:8px 16px;font-size:12px;margin:0;${bioEnrolled?'background:rgba(239,68,68,.18);color:#ef4444;box-shadow:none':''}"
+        style="padding:8px 16px;font-size:0.8571rem;margin:0;${bioEnrolled?'background:rgba(239,68,68,.18);color:#ef4444;box-shadow:none':''}"
       >${bioEnrolled?'Remove':'Enable'}</button>` : ''}
     </div>`:''}
   `;
@@ -4414,8 +4423,8 @@ function _faviconUrl(site){
 function _faviconHtml(site,label){
   const url=_faviconUrl(site);
   const letter=(label||site||'?')[0].toUpperCase();
-  if(url) return `<img src="${url}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt=""><span style="display:none;width:100%;height:100%;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--accent)">${letter}</span>`;
-  return `<span style="font-size:14px;font-weight:700">${letter}</span>`;
+  if(url) return `<img src="${url}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt=""><span style="display:none;width:100%;height:100%;align-items:center;justify-content:center;font-size:1rem;font-weight:700;color:var(--accent)">${letter}</span>`;
+  return `<span style="font-size:1rem;font-weight:700">${letter}</span>`;
 }
 
 /* ── Copy with auto-clear ── */
@@ -4450,14 +4459,14 @@ function _vaultCardHTML(p){
   const col=_passStrengthColor(str);
   const lbl=_passStrengthLabel(str);
   const typeIcon=_vaultTypeIcon(t);
-  const typeChip=`<span class="vault-card-chip"><span class="ms" style="font-size:12px">${typeIcon}</span>${_vaultTypeLabel(t)}</span>`;
+  const typeChip=`<span class="vault-card-chip"><span class="ms" style="font-size:0.8571rem">${typeIcon}</span>${_vaultTypeLabel(t)}</span>`;
 
   if(t==='card'){
     const cardType=p.cardType==='debit'?'Debit':'Credit';
     return`<div class="vault-card" id="vc-${p.id}">
       <div class="vault-card-top">
         <div class="vault-favicon" style="background:linear-gradient(135deg,var(--accent-soft),var(--surface3))">
-          <span class="ms" style="font-size:20px;color:var(--accent)">credit_card</span>
+          <span class="ms" style="font-size:1.4286rem;color:var(--accent)">credit_card</span>
         </div>
         <div style="flex:1;min-width:0">
           <div class="vault-site">${p.label||'Card'}</div>
@@ -4485,7 +4494,7 @@ function _vaultCardHTML(p){
     return`<div class="vault-card" id="vc-${p.id}" style="--folder-color:#22c55e">
       <div class="vault-card-top">
         <div class="vault-favicon" style="background:rgba(34,197,94,.15);border-color:rgba(34,197,94,.3)">
-          <span class="ms" style="font-size:20px;color:#22c55e">account_balance</span>
+          <span class="ms" style="font-size:1.4286rem;color:#22c55e">account_balance</span>
         </div>
         <div style="flex:1;min-width:0">
           <div class="vault-site">${p.bankName||'Bank'}</div>
@@ -4513,11 +4522,11 @@ function _vaultCardHTML(p){
     return`<div class="vault-card" id="vc-${p.id}" style="--folder-color:#f59e0b">
       <div class="vault-card-top">
         <div class="vault-favicon" style="background:rgba(245,158,11,.15);border-color:rgba(245,158,11,.3)">
-          <span class="ms" style="font-size:20px;color:#f59e0b">key</span>
+          <span class="ms" style="font-size:1.4286rem;color:#f59e0b">key</span>
         </div>
         <div style="flex:1;min-width:0">
           <div class="vault-site">${p.label||'Password'}</div>
-          ${p.notes?`<div class="vault-user" style="font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p.notes.slice(0,40)}</div>`:''}
+          ${p.notes?`<div class="vault-user" style="font-size:0.7857rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p.notes.slice(0,40)}</div>`:''}
         </div>
         ${typeChip}
       </div>
@@ -4539,7 +4548,7 @@ function _vaultCardHTML(p){
     return`<div class="vault-card" id="vc-${p.id}" style="--folder-color:#6366f1">
       <div class="vault-card-top">
         <div class="vault-favicon" style="background:rgba(99,102,241,.15);border-color:rgba(99,102,241,.3)">
-          <span class="ms" style="font-size:20px;color:#6366f1">description</span>
+          <span class="ms" style="font-size:1.4286rem;color:#6366f1">description</span>
         </div>
         <div style="flex:1;min-width:0">
           <div class="vault-site">${p.label||'Document'}</div>
@@ -4561,7 +4570,7 @@ function _vaultCardHTML(p){
   }
 
   // default: password
-  const strLbl=lbl?`<span style="font-size:10px;font-weight:700;color:${col};background:${col}22;padding:2px 7px;border-radius:20px;border:1px solid ${col}44">${lbl}</span>`:'';
+  const strLbl=lbl?`<span style="font-size:0.7143rem;font-weight:700;color:${col};background:${col}22;padding:2px 7px;border-radius:20px;border:1px solid ${col}44">${lbl}</span>`:'';
   return`<div class="vault-card" id="vc-${p.id}">
     <div class="vault-card-top">
       <div class="vault-favicon">${_faviconHtml(p.site,p.label||p.site)}</div>
@@ -4814,8 +4823,8 @@ function openVaultModal(existing){
       </div>
       <div class="pass-gen-row">
         <input type="range" id="vm-gen-len" min="8" max="64" value="${p.pass?p.pass.length:20}" style="flex:1;accent-color:var(--accent)">
-        <span id="vm-gen-len-val" style="font-size:12px;color:var(--text2);min-width:24px;text-align:center">${p.pass?p.pass.length:20}</span>
-        <label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--text2);cursor:pointer"><input type="checkbox" id="vm-gen-sym" checked style="accent-color:var(--accent)"> Sym</label>
+        <span id="vm-gen-len-val" style="font-size:0.8571rem;color:var(--text2);min-width:24px;text-align:center">${p.pass?p.pass.length:20}</span>
+        <label style="display:flex;align-items:center;gap:4px;font-size:0.8571rem;color:var(--text2);cursor:pointer"><input type="checkbox" id="vm-gen-sym" checked style="accent-color:var(--accent)"> Sym</label>
         <button class="vault-copy-btn" id="vm-gen-btn"><span class="ms">refresh</span> Gen</button>
       </div>
       <div class="form-group" style="margin-top:14px">
@@ -4872,8 +4881,8 @@ function openVaultModal(existing){
       </div>
       <div class="pass-gen-row">
         <input type="range" id="vm-gen-len" min="8" max="64" value="20" style="flex:1;accent-color:var(--accent)">
-        <span id="vm-gen-len-val" style="font-size:12px;color:var(--text2);min-width:24px;text-align:center">20</span>
-        <label style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--text2);cursor:pointer"><input type="checkbox" id="vm-gen-sym" checked style="accent-color:var(--accent)"> Sym</label>
+        <span id="vm-gen-len-val" style="font-size:0.8571rem;color:var(--text2);min-width:24px;text-align:center">20</span>
+        <label style="display:flex;align-items:center;gap:4px;font-size:0.8571rem;color:var(--text2);cursor:pointer"><input type="checkbox" id="vm-gen-sym" checked style="accent-color:var(--accent)"> Sym</label>
         <button class="vault-copy-btn" id="vm-gen-btn"><span class="ms">refresh</span> Gen</button>
       </div>
       <div class="form-group" style="margin-top:14px">
