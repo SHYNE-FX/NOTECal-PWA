@@ -356,19 +356,9 @@ nav.header{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .modal-editor{height:100dvh!important}
 .modal-head{
   display:flex;align-items:center;gap:10px;
-  padding:16px 18px;
-  border-bottom:1px solid var(--accent-border);
-  background:rgba(var(--accent-r),var(--accent-g),var(--accent-b),.1);
-  backdrop-filter:blur(12px);
+  padding:16px 18px;border-bottom:1px solid var(--border);
   flex-shrink:0;
 }
-[data-theme=light] .modal-head{
-  background:var(--accent);
-  border-bottom:1px solid var(--accent);
-  color:#fff;
-}
-[data-theme=light] .modal-head .ibtn,
-[data-theme=light] .modal-head .ibtn.accent{color:#fff}
 .modal-head h2{font-size:1.1429rem;font-weight:700;flex:1}
 .modal-body{
   flex:1;overflow-y:auto;padding:18px;
